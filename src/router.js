@@ -3,6 +3,7 @@ import Items from '@/components/items.vue'
 import BookItem from '@/components/BookItem.vue'
 import About from '@/components/About.vue'
 import Copies from '@/components/Copies.vue'
+import CreateBook from '@/components/CreateBook.vue'
 const routes = [
   {
     path: '/',
@@ -19,6 +20,10 @@ const routes = [
   {
     path: '/copies',
     component: Copies,
+  },
+  {
+    path: '/createBook',
+    component: CreateBook,
   },
 ]
 

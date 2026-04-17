@@ -3,9 +3,9 @@ import axios from 'axios';
 const backendUrl = import.meta.env.VITE_BACKEND_URL
 export const useAuthStore = defineStore('auth', {
   state: () => ({
-    user: null,          // Данные пользователя
-    token: localStorage.getItem('token') || null,  // Токен из localStorage
-    isAuthenticated: false,  // Статус аутентификации
+    user: null,
+    token: localStorage.getItem('token') || null,
+    isAuthenticated: false,
     errorMessage: "",
   }),
 
